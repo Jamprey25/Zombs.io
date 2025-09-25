@@ -4,3 +4,4 @@ obj/
 bin/
 obj/
 *.xnb
+Content/bin/WindowsStoreApp/map.xnb
