@@ -1,0 +1,21 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/../../../../Downloads/zombie.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/zombie.xnb","TextureProcessor","Texture2DContent",7181,12181,0.1860094
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/background.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/background.xnb","TextureProcessor","Texture2DContent",1773172,3686485,0.2171547
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bullet.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/bullet.xnb","TextureProcessor","Texture2DContent",3468,485,0.0388384
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/cannon.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/cannon.xnb","TextureProcessor","Texture2DContent",9099,19489,0.0399792
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/File.spritefont","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/File.xnb","FontDescriptionProcessor","SpriteFontContent",2008,21521,0.545997
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/goldStash.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/goldStash.xnb","TextureProcessor","Texture2DContent",31931,47605,0.0349992
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/laser.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/laser.xnb","TextureProcessor","Texture2DContent",4453,6169,0.0270014
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/map.jpg","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/map.xnb","TextureProcessor","Texture2DContent",2833390,247280085,10.43598
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/player.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/player.xnb","TextureProcessor","Texture2DContent",10557,23153,0.3030039
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/stone.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/stone.xnb","TextureProcessor","Texture2DContent",10829,49369,0.0909991
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/tower.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/tower.xnb","TextureProcessor","Texture2DContent",10683,19681,0.0809946
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/tree.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/tree.xnb","TextureProcessor","Texture2DContent",13954,87665,0.069996
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.1.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.1.xnb","TextureProcessor","Texture2DContent",286,1289,0.0469985
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.2.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.2.xnb","TextureProcessor","Texture2DContent",2686,147541,0.1110053
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.3.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.3.xnb","TextureProcessor","Texture2DContent",1374,5269,0.0569981
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.4.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.4.xnb","TextureProcessor","Texture2DContent",1140,5269,0.0449979
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.5.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.5.xnb","TextureProcessor","Texture2DContent",1401,5269,0.0620013
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.6.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.6.xnb","TextureProcessor","Texture2DContent",1383,5269,0.0489981
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.7.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.7.xnb","TextureProcessor","Texture2DContent",1353,5269,0.0410089
+"D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.8.png","D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bin/WindowsStoreApp/wall.8.xnb","TextureProcessor","Texture2DContent",1376,5269,0.0669959

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Profile>Reach</Profile>
+  <Platform>WindowsStoreApp</Platform>
+  <Config />
+  <SourceFiles>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/../../../../Downloads/zombie.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/background.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/bullet.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/cannon.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/File.spritefont</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/goldStash.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/laser.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/map.jpg</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/player.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/stone.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/tower.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/tree.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.1.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.2.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.3.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.4.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.5.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.6.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.7.png</File>
+    <File>D:/Users/JAmprey25/Desktop/zombs.io/zombs.io/Content/wall.8.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File>zombie.png</File>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
